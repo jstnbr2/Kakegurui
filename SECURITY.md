@@ -1,21 +1,4 @@
-# Security Policy
-
-## Supported Versions
-
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
-
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+# Creator's note
+-Hey! Thanks for stopping by. This is the creator speaking please mind that this site is my personal playground for coding experiments and creative projects. I’m currently on a journey to sharpen my skills as a developer, so everything you see here is a work in progress created for fun and learning. I'm also aware that since this is a public site, please browse with common sense. I take security seriously as I learn, but remember that this is a personal project. Enjoy the content, and thanks for supporting my growth as a coder!
+## Disclaimer !
+-Please note that this is a public repository/site. While I strive to maintain high standards, this site is provided "as is." Users should exercise caution when interacting with public web projects. I am committed to responsible development and proactive security, but please use this space responsibly !
